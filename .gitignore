@@ -1,0 +1,53 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+*.log
+
+# TypeScript
+*.tsbuildinfo
+dist/
+build/
+
+# Sui Move
+contracts/*/build/
+*.mv
+*.mvir
+
+# Circom
+circuits/build/
+circuits/*.r1cs
+circuits/*.sym
+circuits/*.wasm
+circuits/*.zkey
+circuits/*.ptau
+circuits/*_js/
+circuits/pot10_*.ptau
+
+# ZK Proofs
+*.proof
+*.vk
+*.pk
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test artifacts
+/tmp/
+*.tmp
+
+# Compiled output
+scripts/*.js
+scripts/*.js.map

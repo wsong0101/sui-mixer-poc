@@ -1,0 +1,24 @@
+{
+    "name": "sui-mixer-poc",
+    "version": "1.0.0",
+    "description": "Sui Privacy PoC with Walrus",
+    "type": "module",
+    "main": "scripts/index.ts",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "tsx scripts/index.ts"
+    },
+    "dependencies": {
+        "@mysten/sui": "^1.21.1",
+        "axios": "^1.6.0",
+        "circomlibjs": "^0.1.7",
+        "dotenv": "^16.3.1",
+        "snarkjs": "^0.7.5"
+    },
+    "devDependencies": {
+        "@types/node": "^20.8.7",
+        "ts-node": "^10.9.1",
+        "typescript": "^5.2.2",
+        "tsx": "^4.7.0"
+    }
+}
